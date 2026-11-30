@@ -419,8 +419,7 @@ Potential extensions, not implemented in the current project:
 
 Aspiring Cloud Engineer | AWS | DevOps | Terraform | CI/CD
 
-- [GitHub](https://github.com/VENKATASUBBARAO13)
-- [Portfolio](https://venkata-subbarao-portfolio.vercel.app/)
+- [GitHub](https://github.com/sarathshankar452)
 
 ---
 
